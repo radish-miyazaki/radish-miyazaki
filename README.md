@@ -43,9 +43,7 @@ Go だったり TypeScript だったり、Functional Programming が好きです
 
 <p>
 <a href="https://zenn.dev/yoshiki_hidaka"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/b-zenn.png"><img src="assets/b-zenn.gif" alt="Zenn" width="88" height="31"></picture></a>
-<a href="https://radish-miyazaki.github.io/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/b-blog.png"><img src="assets/b-blog.gif" alt="ブログ" width="88" height="31"></picture></a>
 <a href="https://entropy-notes.dev"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/b-entropy.png"><img src="assets/b-entropy.gif" alt="Entropy" width="88" height="31"></picture></a>
-<a href="https://detailed-glass-19c.notion.site/Learning-ba3d69693156431296036d6e102d68ac"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/b-notion.png"><img src="assets/b-notion.gif" alt="Notion" width="88" height="31"></picture></a>
 <a href="https://x.com/ruby_engineer"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/b-x.png"><img src="assets/b-x.gif" alt="X" width="88" height="31"></picture></a>
 </p>
 
