@@ -19,12 +19,12 @@ since 28 September 2020
 
 <p align="left">
 <!-- 更新履歴ここから -->
+・2026/12/31　Release　<a href="https://github.com/getkeystile/keystile/releases/tag/v0.2.4">keystile v0.2.4</a> <picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/new.png"><img src="assets/new.gif" alt="NEW!" align="top"></picture><br>
 ・2026/12/31　Release　<a href="https://github.com/getkeystile/keystile/releases/tag/v0.2.3">keystile v0.2.3</a> <picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/new.png"><img src="assets/new.gif" alt="NEW!" align="top"></picture><br>
 ・2026/12/30　Release　<a href="https://github.com/getkeystile/keystile/releases/tag/v0.2.2">keystile v0.2.2</a> <picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/new.png"><img src="assets/new.gif" alt="NEW!" align="top"></picture><br>
 ・2026/12/27　Release　<a href="https://github.com/getkeystile/keystile/releases/tag/v0.2.1">keystile v0.2.1</a> <picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/new.png"><img src="assets/new.gif" alt="NEW!" align="top"></picture><br>
 ・2026/12/23　Zenn　<a href="https://zenn.dev/yoshiki_hidaka/articles/59a3a9f619f288">OCaml のライブラリを opam に出すまで</a><br>
 ・2026/12/17　Release　<a href="https://github.com/getkeystile/terraform-provider-keystile/releases/tag/v0.2.0">terraform-provider-keystile v0.2.0</a><br>
-・2026/12/17　Release　<a href="https://github.com/getkeystile/keystile/releases/tag/v0.2.0">keystile v0.2.0</a><br>
 ・2026/12/09　Zenn　<a href="https://zenn.dev/xtm_blog/articles/agent-vault-credential-proxy">その API キー、エージェントに読まれてない？</a><br>
 ・2026/11/16　Entropy　<a href="https://entropy-notes.dev/books/shape-up%EF%BC%9A-stop-running-in-circles-and-ship-work-that-matters">Shape Up: Stop Running in Circles and Ship Work that Matters</a><br>
 ・2026/07/09　Zenn　<a href="https://zenn.dev/xtm_blog/articles/9b7fa5f94eae28">ミューテーションテストのススメ</a>
